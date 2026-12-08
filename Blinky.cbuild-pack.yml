@@ -1,0 +1,20 @@
+cbuild-pack:
+  resolved-packs:
+    - resolved-pack: ARM::CMSIS@6.3.0
+      selected-by-pack:
+        - ARM::CMSIS@6.3.0
+    - resolved-pack: ARM::CMSIS-Compiler@2.3.0
+      selected-by-pack:
+        - ARM::CMSIS-Compiler@2.3.0
+    - resolved-pack: ARM::CMSIS-RTX@5.9.1
+      selected-by-pack:
+        - ARM::CMSIS-RTX@5.9.1
+    - resolved-pack: ARM::CMSIS-View@1.2.0
+      selected-by-pack:
+        - ARM::CMSIS-View@1.2.0
+    - resolved-pack: Keil::MCB54110_BSP@1.2.0
+      selected-by-pack:
+        - Keil::MCB54110_BSP@^1.2.0
+    - resolved-pack: NXP::LPC54114_DFP@13.0.0
+      selected-by-pack:
+        - NXP::LPC54114_DFP@^13.0.0
